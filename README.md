@@ -29,15 +29,14 @@ for logistics companies.
 ## Tools and Technologies
 
 - Python
-- SQL
 - Pandas and NumPy
-- Power BI
+- Tableau
 - Jupyter Notebook
 - GitHub
 
 ## Dataset
 
-Proposed dataset: Amazon Last Mile Routing Research Dataset.
+Proposed dataset: Indian Super Markt Last Mile Routing Research Dataset.
 
 ## Project Status
 
